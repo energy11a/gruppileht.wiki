@@ -1,5 +1,8 @@
 Welcome to the gruppileht wiki!
-Siin on midagi projekti kohta.
+Siin on meie projekti dokumentatsioon.
+
+# Ülesehitus
+Veebileht on struktuurilt loodud nii, et kõik lehed kasutavad uhte CSS faili, et saada enda üldine kujundus ja struktuur. Kui tarvis lõime lehtedele ka eraldi oma CSS et muuta just selle lehe kindlate elementide kujundust.
 
 #  esimene.html
 ##  Kuidas see töötab?
